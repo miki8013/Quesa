@@ -1,0 +1,282 @@
+[
+  {
+    "category": "account",
+    "keywords": ["create account", "sign up", "register", "new account"],
+    "answer": "To create an account: open the app, tap \"Sign up\", enter your Ethiopian phone number, set a password, and verify your phone with the 6-digit OTP code we send you."
+  },
+  {
+    "category": "account",
+    "keywords": ["verify phone", "otp", "verification code", "6 digit", "confirm number"],
+    "answer": "After entering your details, you'll receive a 6-digit code via SMS or via the Telegram bot @VerificationCodes. Enter the code in the app within the time limit."
+  },
+  {
+    "category": "account",
+    "keywords": ["didn't receive code", "no sms", "resend code", "code not arrived", "not receiving code"],
+    "answer": "Wait 60 seconds, then tap \"Resend code\". Make sure your phone number is correct (Ethiopian format). If it still doesn't arrive, try the Telegram option (@VerificationCodes) or contact support."
+  },
+  {
+    "category": "account",
+    "keywords": ["too many otp attempts", "locked out", "otp locked", "too many attempts"],
+    "answer": "Too many failed OTP attempts temporarily locks that phone number. Please wait a few minutes before trying again. If the wait is very long, contact our support team."
+  },
+  {
+    "category": "account",
+    "keywords": ["forgot password", "reset password", "change password"],
+    "answer": "On the login screen, tap \"Forgot password?\", enter your phone number, verify with the OTP code, then set a new password."
+  },
+  {
+    "category": "account",
+    "keywords": ["email login", "sign in with email", "use email"],
+    "answer": "PharmaET uses your Ethiopian phone number as your main identifier. Email is optional — you can add it in your profile, but you cannot use it to log in."
+  },
+  {
+    "category": "account",
+    "keywords": ["update profile", "change name", "edit profile", "profile photo", "change email"],
+    "answer": "Go to Profile → Edit Profile. You can update your name, email, and profile picture there."
+  },
+  {
+    "category": "account",
+    "keywords": ["delete account", "remove account", "close account"],
+    "answer": "Go to Profile → Delete Account. ⚠️ Warning: this is permanent. You will lose your entire order history, chat records, reviews, and saved addresses. Type your confirmation and tap \"Delete Forever.\""
+  },
+  {
+    "category": "account",
+    "keywords": ["account suspended", "account banned", "why suspended", "why banned"],
+    "answer": "Accounts can be suspended for violations of our terms. Please contact our support team for details and to appeal the decision."
+  },
+  {
+    "category": "account",
+    "keywords": ["invalid phone or password", "can't log in", "cannot login", "wrong password", "login failed", "account not found"],
+    "answer": "Double-check your phone number (Ethiopian format) and password. If you've forgotten your password, tap \"Forgot Password\" on the login screen. If it says \"Account not found\", you may not have registered yet — tap \"Sign up\"."
+  },
+  {
+    "category": "products",
+    "keywords": ["what products", "what do you sell", "what can i buy", "product types", "categories"],
+    "answer": "PharmaET sells nutritional supplements, skincare products, beauty products, and medicines. Products are organized into categories and sub-categories so you can browse easily."
+  },
+  {
+    "category": "products",
+    "keywords": ["search product", "find product", "how to search", "look for product"],
+    "answer": "Tap the search icon on the home screen and type the product name, brand, or ingredient — for example \"Paracetamol\", \"Vitamin C\", or \"moisturizer\"."
+  },
+  {
+    "category": "products",
+    "keywords": ["filter", "sort", "price range", "filter products", "sort products"],
+    "answer": "Tap \"Filter & Sort\" to filter by price range, rating, or in-stock only. You can sort by newest, lowest price, highest price, or top rated."
+  },
+  {
+    "category": "products",
+    "keywords": ["out of stock", "not available", "unavailable"],
+    "answer": "\"Out of Stock\" means the product is temporarily unavailable and can't be added to your cart. Stock is updated regularly, so check back soon."
+  },
+  {
+    "category": "products",
+    "keywords": ["discount", "old price", "sale", "how much saved", "offer"],
+    "answer": "The \"Old Price\" is the original price before a sale. The discounted price is what you pay now. You'll also see \"You saved X ETB\" showing the difference."
+  },
+  {
+    "category": "products",
+    "keywords": ["product details", "ingredients", "how to use", "expiry", "dosage", "warnings", "benefits"],
+    "answer": "Each product page shows: name, brand, price, description, ingredients, how to use, benefits, warnings, dosage (for medicines), skin type (for skincare), serving size (for supplements), expiry date, and customer reviews."
+  },
+  {
+    "category": "products",
+    "keywords": ["review", "rating", "leave review", "write review", "stars"],
+    "answer": "Logged-in users can leave one review per product (1–5 stars + a comment). You can edit or delete your own review at any time."
+  },
+  {
+    "category": "cart",
+    "keywords": ["add to cart", "buy now", "add item", "how to buy"],
+    "answer": "On any product page, tap \"Add to Cart\" to add it to your cart, or \"Buy Now\" to go straight to checkout."
+  },
+  {
+    "category": "cart",
+    "keywords": ["view cart", "open cart", "see cart", "my cart"],
+    "answer": "Tap the cart icon at the bottom of the screen to view your cart."
+  },
+  {
+    "category": "cart",
+    "keywords": ["remove from cart", "delete from cart", "remove item"],
+    "answer": "Swipe the item or tap the remove button inside the cart to remove it."
+  },
+  {
+    "category": "cart",
+    "keywords": ["quantity", "change quantity", "how many", "adjust quantity"],
+    "answer": "Use the +/- buttons next to each item in your cart to adjust quantities. You can't add more than the available stock."
+  },
+  {
+    "category": "checkout",
+    "keywords": ["checkout", "place order", "how to order", "complete order"],
+    "answer": "To check out you need: your full name, phone number, delivery location (GPS, map pin, or saved address), a payment method, and a receipt image if paying by bank transfer."
+  },
+  {
+    "category": "checkout",
+    "keywords": ["delivery note", "instructions", "special instructions", "note to driver"],
+    "answer": "The delivery note is an optional field (max 300 characters) where you can add instructions for the delivery person — e.g., \"Near St. George Church, Building 4, 2nd floor.\""
+  },
+  {
+    "category": "checkout",
+    "keywords": ["delivery location", "set location", "how to set address", "gps location", "map pin"],
+    "answer": "You have three options for delivery location:\n1. Use my current location — detects your GPS automatically\n2. Use my last saved location — uses your previous order address\n3. Pick on map — search or tap anywhere on Google Maps to pin your exact spot"
+  },
+  {
+    "category": "checkout",
+    "keywords": ["location permission", "why location", "allow location"],
+    "answer": "We need your location only to deliver your order accurately. PharmaET never shares your location data with third parties."
+  },
+  {
+    "category": "payment",
+    "keywords": ["payment methods", "how to pay", "payment options", "accepted payments"],
+    "answer": "Available payment methods (as configured by the store) may include:\n• Chapa digital payment — supports telebirr, CBE, Amole, and card payments\n• Bank transfer — transfer manually and upload your receipt\n• Cash on delivery — pay when your order arrives\nCheck the checkout screen for what's currently available."
+  },
+  {
+    "category": "payment",
+    "keywords": ["chapa", "chapa payment", "online payment", "digital payment"],
+    "answer": "After confirming your order, the app opens a secure Chapa payment page in your browser. Complete the payment there, then return to the app — we'll verify your payment automatically."
+  },
+  {
+    "category": "payment",
+    "keywords": ["processing fee", "extra fee", "service fee", "fee"],
+    "answer": "Some payment methods include an extra processing fee charged by the payment provider. You'll see a full breakdown at checkout: Subtotal + Processing Fee = Total."
+  },
+  {
+    "category": "payment",
+    "keywords": ["bank transfer", "transfer payment", "upload receipt", "receipt upload"],
+    "answer": "Select \"Bank Transfer\" at checkout. The app shows you the account number and holder name to transfer to. After transferring, upload a clear photo of your receipt. Our team will verify and approve your order manually."
+  },
+  {
+    "category": "payment",
+    "keywords": ["payment pending", "order pending", "payment not confirmed", "still pending"],
+    "answer": "\"Pending\" means we haven't confirmed your payment yet. If you completed the payment, your order should update automatically within a few minutes. You'll get a notification when it's confirmed."
+  },
+  {
+    "category": "payment",
+    "keywords": ["debit card", "credit card", "card payment", "visa", "mastercard"],
+    "answer": "Yes, card payments are supported through Chapa's digital payment option."
+  },
+  {
+    "category": "payment",
+    "keywords": ["payment secure", "is it safe", "card details safe", "security"],
+    "answer": "Yes. Payments go through Chapa, a certified Ethiopian payment gateway. PharmaET never stores your card details. Payments are verified server-side."
+  },
+  {
+    "category": "payment",
+    "keywords": ["telebirr", "cbe", "amole"],
+    "answer": "These mobile payment options are available through Chapa's digital payment page. Select \"Chapa\" at checkout and you'll be able to choose telebirr, CBE, Amole, or card."
+  },
+  {
+    "category": "orders",
+    "keywords": ["my orders", "see orders", "order history", "where are my orders", "find order"],
+    "answer": "Tap \"Orders\" in the bottom navigation bar. You'll find two tabs: \"Active Orders\" and \"Order History\"."
+  },
+  {
+    "category": "orders",
+    "keywords": ["order status", "what does pending mean", "order status meaning", "delivering", "paid status"],
+    "answer": "Here's what each order status means:\n• Pending — placed, awaiting payment or processing\n• Paid — payment confirmed, being processed\n• Delivering — on its way to you\n• Delivered — arrived\n• Cancelled — cancelled by you or the system\n• Payment Failed — digital payment was not successful"
+  },
+  {
+    "category": "orders",
+    "keywords": ["cancel order", "how to cancel", "undo order"],
+    "answer": "You can cancel an order only while it's still \"Pending\". Go to Order Details and tap \"Cancel Order\". Once the order is Paid or being Delivered, it cannot be cancelled through the app — contact support immediately."
+  },
+  {
+    "category": "orders",
+    "keywords": ["modify order", "change order", "edit order"],
+    "answer": "In some cases you can modify an order if it's still pending. Contact support as quickly as possible and we'll do our best to help."
+  },
+  {
+    "category": "orders",
+    "keywords": ["track order", "where is my order", "order tracking", "delivery status"],
+    "answer": "Open your order in the Orders screen. The status updates in real time — when your order moves to \"Delivering\" you'll see it immediately and receive a notification."
+  },
+  {
+    "category": "orders",
+    "keywords": ["reorder", "order again", "buy again"],
+    "answer": "Go to Order History, open the order, and tap the \"Reorder\" option to add the same items to your cart."
+  },
+  {
+    "category": "orders",
+    "keywords": ["receipt", "invoice", "order receipt", "order breakdown"],
+    "answer": "Your order details screen shows a full breakdown: subtotal, processing fees, and total. For bank transfers, you can also view your uploaded receipt there."
+  },
+  {
+    "category": "notifications",
+    "keywords": ["not getting notifications", "no notifications", "notifications not working", "enable notifications"],
+    "answer": "Go to your phone Settings → Apps → PharmaET → Notifications and make sure they're enabled. Inside the app, also check Profile → Notification Settings."
+  },
+  {
+    "category": "notifications",
+    "keywords": ["what notifications", "types of notifications", "notification types"],
+    "answer": "You'll receive notifications for: order status updates (paid, delivering, delivered), payment confirmations, promotions, and new product announcements."
+  },
+  {
+    "category": "notifications",
+    "keywords": ["clear notifications", "delete notifications", "remove notifications"],
+    "answer": "Open the Notifications screen, tap the menu, and select \"Clear All\". Note: this cannot be undone."
+  },
+  {
+    "category": "consultation",
+    "keywords": ["consultation", "pharmacist", "chat with pharmacist", "health advice", "professional advice"],
+    "answer": "The Consultation feature lets you chat in real time with a pharmacist or health professional for personalized advice. Note: this feature requires a separate payment to access."
+  },
+  {
+    "category": "consultation",
+    "keywords": ["consultation free", "consultation cost", "consultation fee"],
+    "answer": "The Consultation feature is not free — it requires a payment. The fee is shown before you start."
+  },
+  {
+    "category": "settings",
+    "keywords": ["change language", "amharic", "english", "language setting", "app language"],
+    "answer": "Go to Profile → Change Language to switch between English and Amharic (አማርኛ)."
+  },
+  {
+    "category": "settings",
+    "keywords": ["dark mode", "light mode", "theme", "change theme"],
+    "answer": "Go to Profile → Theme. You can choose Light, Dark, or System (follows your phone's setting)."
+  },
+  {
+    "category": "technical",
+    "keywords": ["no internet", "no connection", "connection error", "offline"],
+    "answer": "Check your Wi-Fi or mobile data connection. If you're connected but still seeing this error, try closing and reopening the app."
+  },
+  {
+    "category": "technical",
+    "keywords": ["app slow", "loading", "app freezing", "keeps loading", "slow app"],
+    "answer": "Check your internet connection first. If the problem continues, try clearing the app cache in your device settings, or reinstall the app."
+  },
+  {
+    "category": "technical",
+    "keywords": ["server unavailable", "server error", "maintenance", "service unavailable"],
+    "answer": "Our server may be undergoing maintenance. Wait a few minutes and try again. If it persists for over 30 minutes, please contact our support team."
+  },
+  {
+    "category": "technical",
+    "keywords": ["map not loading", "google maps", "map error", "location map"],
+    "answer": "Make sure you have a stable internet connection and that location permissions are enabled for PharmaET in your device settings."
+  },
+  {
+    "category": "technical",
+    "keywords": ["gps slow", "gps timeout", "gps not working", "location taking long"],
+    "answer": "If GPS is slow or timing out, you can skip it and either use your last saved address or pick your location manually on the map."
+  },
+  {
+    "category": "technical",
+    "keywords": ["receipt upload failed", "can't upload receipt", "image upload error"],
+    "answer": "Make sure your image is JPG, PNG, or WEBP format and under 5MB. Try again with a clearer, well-lit photo of the receipt."
+  },
+  {
+    "category": "privacy",
+    "keywords": ["privacy", "data", "share data", "privacy policy", "terms", "terms and conditions"],
+    "answer": "Your location is used only to deliver your order and is never shared with third parties. You can read our full Privacy Policy and Terms at: Profile → Privacy Policy / Terms and Conditions (last updated January 2025)."
+  },
+  {
+    "category": "general",
+    "keywords": ["hello", "hi", "hey", "good morning", "good afternoon", "salam", "selam"],
+    "answer": "Hey! 👋 I'm the PharmaET support bot. I can help you with:\n\n• 🛒 Placing and tracking orders\n• 💳 Payment questions\n• 👤 Account help\n• 📦 Delivery info\n• 🔧 Technical issues\n\nWhat do you need help with?"
+  },
+  {
+    "category": "general",
+    "keywords": ["what is pharmaet", "what is this", "about pharmaet", "about this app"],
+    "answer": "PharmaET is an Ethiopian pharmacy e-commerce app. You can browse and order nutritional supplements, skincare, beauty products, and medicines — delivered right to your door. Currency is ETB (Ethiopian Birr) and we support both English and Amharic."
+  }
+]
