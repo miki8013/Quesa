@@ -7,7 +7,6 @@ const path = require('path');
 // ─── Startup validation ────────────────────────────────────────────────────────
 const BOT_TOKEN = process.env.BOT_TOKEN;
 if (!BOT_TOKEN) {
-  console.error('ERROR: BOT_TOKEN is missing. Set it in your .env file.');
   process.exit(1);
 }
 
@@ -52,7 +51,7 @@ function nextTicketId() {
 const faqsPath = path.join(__dirname, 'faqs.json');
 function loadFaqs() {
   try { return JSON.parse(fs.readFileSync(faqsPath, 'utf8')); }
-  catch (e) { console.error('Failed to load faqs.json:', e.message); return []; }
+  catch (e) { return []; }
 }
 
 // ─── Typo-tolerant text normaliser ───────────────────────────────────────────
@@ -353,8 +352,6 @@ async function sendTicketToSupport(bot, session, ctx) {
 
   // Get next support link for load balancing
   const assignedLink = SUPPORT.getNextLink();
-  
-  console.log(`[DEBUG] Sending ticket ${e.ticketId} - Assigned link: ${assignedLink}`);
 
   // Helper to escape Markdown special characters
   const escapeMd = (text) => {
@@ -398,17 +395,13 @@ async function sendTicketToSupport(bot, session, ctx) {
 
   // If no support links configured, fail gracefully
   if (!assignedLink) {
-    console.warn(`[TICKET ${e.ticketId}] No support links configured — ticket not forwarded.`);
     return false;
   }
 
   try {
-    console.log(`[DEBUG] Sending ticket to support agent ${assignedLink}`);
     await bot.telegram.sendMessage(assignedLink, card, { parse_mode: 'Markdown' });
-    console.log(`[DEBUG] Ticket ${e.ticketId} sent successfully to ${assignedLink}`);
     return true;
   } catch (err) {
-    console.error(`[TICKET ${e.ticketId}] Failed to send to ${assignedLink}:`, err.message);
     return false;
   }
 }
@@ -631,7 +624,6 @@ bot.on('callback_query', async (ctx) => {
 
   // ⚠️ ESCALATION CALLBACKS — handled explicitly here since bot.action() won't work with bot.on('callback_query')
   if (data === 'escalate_confirm') {
-    console.log('[DEBUG] escalate_confirm detected in generic callback handler');
     const e = session.escalation;
     if (!e) return ctx.reply("No active ticket found.");
     e.stage = 'done';
@@ -666,7 +658,6 @@ bot.on('callback_query', async (ctx) => {
   }
 
   if (data === 'escalate_submit') {
-    console.log('[DEBUG] escalate_submit detected');
     const e = session.escalation;
     if (!e) return ctx.reply("No active ticket. Type /agent to start one.");
     e.stage = 'confirm';
@@ -695,7 +686,6 @@ bot.on('callback_query', async (ctx) => {
   }
 
   if (data === 'escalate_edit') {
-    console.log('[DEBUG] escalate_edit detected');
     const e = session.escalation;
     if (!e) return;
     e.stage = 'issue';
@@ -704,7 +694,6 @@ bot.on('callback_query', async (ctx) => {
   }
 
   if (data === 'escalate_cancel') {
-    console.log('[DEBUG] escalate_cancel detected');
     session.escalation = null;
     return ctx.reply("Ticket cancelled. Back to the main menu.", mainMenuKeyboard());
   }
@@ -997,25 +986,19 @@ bot.action('escalate_submit', async (ctx) => {
 
 // User confirms — send ticket to support
 bot.action('escalate_confirm', async (ctx) => {
-  console.log('[DEBUG] escalate_confirm callback triggered');
   await ctx.answerCbQuery();
   const userId = ctx.from.id;
   const session = getSession(userId);
-  console.log('[DEBUG] User ID:', userId, 'Has escalation:', !!session.escalation);
   
   if (!session.escalation) return ctx.reply("No active ticket found.");
 
   const e = session.escalation;
   e.stage = 'done';
 
-  console.log(`[DEBUG] Escalation confirm triggered for ticket ${e.ticketId}`);
-
   const sent = await sendTicketToSupport(bot, session, ctx);
   
   // Get the assigned support link for display
   const assignedLink = SUPPORT.getNextLink();
-  
-  console.log(`[DEBUG] Ticket sent: ${sent}, Assigned link: ${assignedLink}`);
 
   if (sent) {
     let confirmMsg = 
@@ -1049,7 +1032,6 @@ bot.action('escalate_confirm', async (ctx) => {
   }
 
   session.escalation = null;
-  console.log('[DEBUG] Escalation completed and cleared');
 });
 
 // User wants to re-type issue
@@ -1078,8 +1060,7 @@ console.log('✅ QuesanBot support bot started.');
 
 // Add error handler
 bot.catch((err, ctx) => {
-  console.error('[BOT ERROR]', err);
-  console.error('[ERROR CONTEXT]', ctx?.updateType, ctx?.update);
+  // Silent error handling
 });
 
 // Graceful shutdown handler
@@ -1090,4 +1071,4 @@ process.once('SIGTERM', () => bot.stop('SIGTERM'));
 const app = express();
 const PORT = process.env.PORT || 3000;
 app.get('/', (_req, res) => res.send('QuesanBot is running.'));
-app.listen(PORT, () => console.log(`✅ Health-check server on port ${PORT}`));
+app.listen(PORT, () => {});
